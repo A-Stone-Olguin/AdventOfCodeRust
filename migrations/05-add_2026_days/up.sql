@@ -1,3 +1,8 @@
+
+INSERT INTO years VALUES
+  (2026)
+ON CONFLICT DO NOTHING;
+
 INSERT INTO days (id, day, part, year) VALUES
 -- ids are made as 100*2026+i
   (202600, 1, 1, 2026), (202601, 1, 2, 2026),

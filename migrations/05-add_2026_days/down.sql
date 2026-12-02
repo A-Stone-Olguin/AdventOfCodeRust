@@ -1,1 +1,3 @@
 DELETE FROM days WHERE year = 2026;
+
+DELETE FROM years WHERE year = 2026;
