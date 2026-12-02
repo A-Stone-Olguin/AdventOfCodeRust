@@ -3,6 +3,7 @@ use crate::years::*;
 
 pub fn year_factory(year_value: ValidYear) -> Box<dyn Year> {
     match year_value {
+        ValidYear::TwentySix => Box::new(Year2026 {}),
         ValidYear::TwentyFive => Box::new(Year2025 {}),
         ValidYear::TwentyFour => Box::new(Year2024 {}),
     }
